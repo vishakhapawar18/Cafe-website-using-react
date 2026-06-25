@@ -9,7 +9,7 @@ import Menu from "./pages/Menu";
 import Reviews from "./pages/Reviews";
 import Booking from "./pages/Booking";
 import Cart from "./pages/Cart";
-import Payment from "./pages/Payment";
+import Payment from "./pages/payment";
 
 function App() {
   return (
